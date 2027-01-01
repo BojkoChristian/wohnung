@@ -1,0 +1,17 @@
+export const BUILTIN = [
+{ id: 'default', type: 'color', name: 'Standard (neutral)', color: '#c9c4ba' },
+{ id: 'putz-weiss', type: 'color', name: 'Putz weiß', color: '#ffffff' },
+{ id: 'putz-hellgrau', type: 'color', name: 'Putz hellgrau', color: '#d4d6d9' },
+{ id: 'putz-beige', type: 'color', name: 'Putz beige', color: '#e6dccb' },
+{ id: 'putz-anthrazit', type: 'color', name: 'Putz anthrazit', color: '#4a4e55' },
+{ id: 'farbe-salbei', type: 'color', name: 'Farbe salbeigrün', color: '#b5c2ab' },
+{ id: 'farbe-blaugrau', type: 'color', name: 'Farbe blaugrau', color: '#9fb0c2' },
+{ id: 'parkett-fischgraet', type: 'wood', name: 'Parkett Eiche hell, Fischgrät', color: '#c7b089', image: 'assets/floors/parkett-fischgraet.jpg', size: 240, angle: 45 },
+{ id: 'parkett-dielen', type: 'wood', name: 'Parkett Eiche hell, Dielen', color: '#c7af89', image: 'assets/floors/parkett-dielen.jpg', size: 240, angle: 0 },
+{ id: 'holz-eiche', type: 'color', name: 'Boden Holz Eiche', color: '#b8905f' },
+{ id: 'mosaik-bunt', type: 'tile', mosaik: 'bunt', name: 'Mosaikfliese bunt 20 × 20', w: 20, h: 20, grout: 2, groutColor: '#e6e0d2', layout: 'straight', rough: 0.85 },
+{ id: 'mosaik-salbei', type: 'tile', mosaik: 'salbei', name: 'Mosaikfliese Salbei/Creme 20 × 20', w: 20, h: 20, grout: 2, groutColor: '#e6e0d2', layout: 'straight', rough: 0.85 },
+{ id: 'muster-weiss', type: 'tile', sample: 'white', name: 'Fliese weiß 60 × 30', w: 60, h: 30, grout: 2, groutColor: '#c9c9c4', layout: 'half' },
+{ id: 'muster-beton', type: 'tile', sample: 'concrete', name: 'Fliese Beton 60 × 60', w: 60, h: 60, grout: 3, groutColor: '#7c7c78', layout: 'straight' },
+{ id: 'muster-anthrazit', type: 'tile', sample: 'anthracite', name: 'Fliese anthrazit 30 × 60', w: 30, h: 60, grout: 3, groutColor: '#222427', layout: 'straight' },
+];
